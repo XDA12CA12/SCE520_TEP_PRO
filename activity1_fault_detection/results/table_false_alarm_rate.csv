@@ -1,0 +1,9 @@
+statistic,FAR normal test run (%),"FAR pre-fault, mean over faults (%)"
+PCA T2,0.52,0.19
+PCA Q,1.25,0.97
+DPCA T2,2.09,0.41
+DPCA Q,1.15,0.94
+CVA Ts2,2.09,0.97
+CVA Tr2,0.84,0.94
+CVA Q,0.94,0.88
+Combined,1.25,0.78

@@ -1,0 +1,4 @@
+,PCA T2,PCA Q,DPCA T2,DPCA Q,CVA Ts2,CVA Tr2,CVA Q,Combined
+"Russell et al. (2000), benchmark data",59.8,73.0,62.0,75.7,79.2,94.4,67.0,
+"This work, benchmark data (same files)",60.5,73.4,62.9,75.9,76.4,94.0,72.3,93.9
+"This work, generated data (IDV 1-20)",57.9,73.7,58.7,77.6,75.9,93.6,70.4,92.7
